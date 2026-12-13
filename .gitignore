@@ -1,0 +1,18 @@
+# Environnement virtuel
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Django
+db.sqlite3
+media/
+
+# Variables d'environnement
+.env
+
+# Fichiers système
+.DS_Store
+.vscode/
