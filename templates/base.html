@@ -1,0 +1,162 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block  title %}AgriCongo | Agriculture Congolaise{% endblock  %}</title>
+    <link rel="stylesheet" href=" {% static 'css/base.css' %}">
+    {% block extra_css %}
+    {% endblock %}
+</head>
+<body>
+
+    <!--logo-->
+
+    <header class="site-header">
+        <div class="container navbar">
+            <a href=" {% url 'core:home' %}" class="logo">
+                <span class="logo-icon"></span>
+
+                <span class="logo-content">
+                    <strong>Agri<span>Congo</span></strong>
+                    <small>Cultivons notre avenir</small>
+                </span>
+            </a>
+
+            <!--Navigation-->
+            <nav class="nav-menu">
+                <a href=" {% url 'core:home' %}" class="nav-link active">
+                    Accueil
+                </a>
+
+                <a href="#" class="nav-link">
+                    Cultures
+                </a>
+
+                <a href="#" class="nav-link">
+                    Élevage
+                </a>
+
+                <a href="#" class="nav-link">
+                    Actualités
+                </a>
+
+                <a href="#" class="nav-link">
+                    Guides
+                </a>
+
+                <a href="#" class="nav-link">
+                    Opportunités
+                </a>
+
+                <a href="#" class="nav-link">
+                    A propos
+                </a>
+            </nav>
+            
+            <!--Contact-->
+            <a href="#" class="nav-link">
+                Nous contacter
+            </a>
+
+
+        </div>
+        
+    </header>
+
+    <main>
+        {% block content %}
+        {% endblock  %}
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href=" {% url 'core:home' %}" class="footer-logo">
+                    <span class="footer-logo-icon"></span>
+                    <span>
+                        <strong>Agri <span>Congo</span></strong>
+                        <small>Cultivons notre avenir.</small>
+                    </span>
+                </a>
+
+                <p class="footer-description">
+                    Ensemble pour une agriculture prospère et durable 
+                    en République du Congo.
+                </p>
+
+                <div class="social-links">
+                    <a href="#" arial-label="Facebook"></a>
+                    <a href="#" arial-label="Youtube"></a>
+                    <a href="#" arial-label="Linkedin"></a>
+                    <a href="#" arial-label="X"></a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h3>Liens utiles</h3>
+                <ul>
+                    <li><a href=" {% url 'core:home' %}">Accueil</a></li>
+                    <li><a href="#">Cultures</a></li>
+                    <li><a href="#">Elevage</a></li>
+                    <li><a href="#">Actualités</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+
+            <h3><span></span> Ressources</h3>
+
+            <ul>
+                <li><a href="#">Guides agricoles</a></li>
+                <li><a href="#">Opportunités</a></li>
+                <li><a href="#">À propos</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+        </div>
+        <div class="footer-newsletter">
+            <h3><span></span> Newsletter</h3>
+
+            <p>
+                Restez informé de nos dernières actualités
+                et opportunités agricoles.
+            </p>
+            <form class="newsletter-form">
+
+                <div class="newsletter-input">
+                    <span></span>
+
+                    <input
+                        type="email"
+                        placeholder="Votre adresse e-mail"
+                        aria-label="Votre adresse e-mail"
+                        required
+                    >
+                </div>
+
+                <button type="submit">
+                    S'abonner 
+                </button>
+
+            </form>
+        </div>
+        </div>
+
+        <div class="footer-bottom">
+
+        <p>
+            &copy;2026 <strong>AgriCongo</strong>. Tous droits réservés.
+        </p>
+
+        <div class="footer-slogan">
+            <span></span>
+            <p>Cultivons aujourd'hui, récoltons demain.</p>
+        </div>
+
+    </div>
+    </footer>
+    
+</body>
+</html>
