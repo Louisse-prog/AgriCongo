@@ -1,19 +1,163 @@
-{% extends "base.html" %}
+{% extends 'base.html' %}
 {% load static %}
 
-{% block  title%}
-Accueil | AgriCongo
-{% endblock  %}
+{% block title %}Accueil | AgriCongo{% endblock %}
 
-{% block  extra_css %}{% endblock  %}
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/home.css' %}">
+{% endblock %}
 
 {% block content %}
-<section>
-    <h2>Découvrez le potentiel agricole du Congo.</h2>
-    <p>
-        Retrouvez des infomations sur les cultures, 
-        l'élevage , les actualités et opportunités en Républiques du Congo.
-    </p>
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="hero-badge">
+            Agriculture de la République du Congo
+        </span>
+
+        <h1>
+            L'agriculture congolaise,
+            <span>un potentiel à révéler.</span>
+        </h1>
+
+        <p class="hero-description">
+            Découvrez les richesses agricoles du Congo,
+            explorez nos cultures et accédez aux ressources
+            et opportunités qui façonnent l'avenir de notre agriculture.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#" class="hero-btn-primary">
+                Explorer nos cultures 
+            </a>
+
+            <a href="#" class="hero-btn-secondary">
+                Découvrir AgriCongo
+            </a>
+        </div>
+
+        <div class="hero-stats">
+
+            <div class="stat">
+                <strong></strong>
+                <div>
+                    <span>Agriculture</span>
+                    <small>Un secteur d'avenir</small>
+                </div>
+            </div>
+
+            <div class="stat">
+                <strong></strong>
+                <div>
+                    <span>Congo</span>
+                    <small>Un potentiel immense</small>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="hero-visual">
+
+        <div class="hero-image-wrapper">
+            <img
+                src="{% static 'images/hero-agriculture.jpeg' %}"
+                alt="Productrice congolaise tenant une récolte de bananes"
+            >
+        </div>
+
+        <div class="hero-floating-card">
+            <span></span>
+            <div>
+                <strong>Notre richesse</strong>
+                <small>Valorisons nos terres agricoles</small>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+<!-- ABOUT SECTION -->
+<section class="about-section">
+
+    <div class="about-container">
+
+        <!-- Image -->
+        <div class="about-image">
+            <img
+                src="{% static 'images/about-agriculture.jpeg' %}"
+                alt="Agriculture congolaise"
+            >
+
+            <div class="about-image-card">
+                <span></span>
+                <div>
+                    <strong>AgriCongo</strong>
+                    <small>Valorisons notre agriculture</small>
+                </div>
+            </div>
+        </div>
+
+        <!-- Content -->
+        <div class="about-content">
+
+            <span class="section-label">
+                QUI SOMMES-NOUS ?
+            </span>
+
+            <h2>
+                Découvrez le potentiel de
+                <span>l'agriculture congolaise</span>
+            </h2>
+
+            <p class="about-description">
+                AgriCongo est un portail numérique dédié à la valorisation
+                de l'agriculture en République du Congo.
+
+                Notre ambition est de faciliter l'accès à l'information,
+                aux connaissances agricoles et aux opportunités pour
+                accompagner le développement du secteur agricole.
+            </p>
+
+            <div class="about-features">
+
+                <div class="about-feature">
+                    <span class="feature-icon"></span>
+                    <div>
+                        <h3>Découvrir nos cultures</h3>
+                        <p>Explorez les principales productions agricoles du Congo.</p>
+                    </div>
+                </div>
+
+                <div class="about-feature">
+                    <span class="feature-icon"></span>
+                    <div>
+                        <h3>Accéder aux connaissances</h3>
+                        <p>Retrouvez des guides et des ressources utiles.</p>
+                    </div>
+                </div>
+
+                <div class="about-feature">
+                    <span class="feature-icon"></span>
+                    <div>
+                        <h3>Saisir les opportunités</h3>
+                        <p>Découvrez les formations, financements et programmes agricoles.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <a href="#" class="about-button">
+                En savoir plus 
+            </a>
+
+        </div>
+
+    </div>
+
 </section>
 
-{% endblock  %}
+{% endblock %}
